@@ -12,7 +12,7 @@ function Dashboard() {
   };
 
   const loadLinks = async () => {
-    const res = await axios.get("http://localhost:5000/api/links");
+    const res = await axios.get("https://tiny-link-app-woxq.vercel.app/api/links");
     setLinks(res.data);
   };
 
@@ -21,7 +21,7 @@ function Dashboard() {
   }, []);
 
   const deleteLink = async (code) => {
-    await axios.delete(`http://localhost:5000/api/links/${code}`);
+    await axios.delete(`https://tiny-link-app-woxq.vercel.app/api/links/${code}`);
     showAlert("Deleted Successfully!");
     loadLinks();
   };
@@ -57,7 +57,7 @@ function Dashboard() {
               <tr key={l.code}>
                 <td>
                   <a
-                    href={`http://localhost:5000/${l.code}`}
+                    href={`https://tiny-link-app-woxq.vercel.app/${l.code}`}
                     target="_blank"
                     rel="noreferrer"
                     className="text-primary"
