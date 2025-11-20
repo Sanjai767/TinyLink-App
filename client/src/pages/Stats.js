@@ -8,7 +8,7 @@ function Stats() {
 
   const loadStats = async () => {
     try {
-      const res = await axios.get(`http://localhost:5000/api/links/${code}`);
+      const res = await axios.get(`https://tiny-link-app-woxq.vercel.app/api/links/${code}`);
       setData(res.data);
     } catch {
       setData("NOT_FOUND");
