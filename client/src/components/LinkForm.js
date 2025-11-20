@@ -16,7 +16,7 @@ function LinkForm({ onCreated }) {
     showAlert("Processing...");
 
     try {
-      await axios.post("http://localhost:5000/api/links", {
+      await axios.post("https://tiny-link-app-woxq.vercel.app/api/links", {
         targetUrl,
         customCode,
       });
